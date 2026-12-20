@@ -7,6 +7,8 @@ description: Review academic manuscripts and research proposals for concept orde
 
 Evaluate what the specified reader can understand at each point, what they must retrieve or infer, and whether a repair preserves the science. Produce an actionable review rather than an overall clarity score. Treat this workflow as research-informed and experimental; distinguish model-predicted difficulty from observed human difficulty.
 
+For an explicit RKA Writer or Proposal Desk handoff, read [references/writer-handoff.md](references/writer-handoff.md) first. Its read-only boundary takes precedence over standalone revision instructions. Review only the supplied edition and scope. Return findings to Writer for the author's decision. Keep author annotations and handoff metadata out of reader packets. A handoff alone authorizes no model calls.
+
 ## Complete and save the work before drafting the report
 
 Treat review as a sequence of recorded tasks. Do not jump from reading the manuscript to generating recommendations. Read [references/staged-review.md](references/staged-review.md) before beginning any review or revision and follow its stage requirements.
