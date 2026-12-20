@@ -39,6 +39,11 @@ A report in English (quotations and suggested wording stay in the manuscript's l
 
 A script renders the report from the checked records; no model writes it. The concept table (where each key term is first mentioned, first explained, and first relied on) is kept in the structured review file beside it.
 
+The [proposed RKA Writer and Proposal Desk handoff](skills/review-academic-writing/references/writer-handoff.md)
+keeps reviews advisory. The reviewer reports what a reader saw or what a proposed
+edit changed. Writer records the author's decision and Desk tracks the request.
+Standalone reviews still use the workflow below.
+
 ## Install
 
 You need Claude Code (or Claude Desktop's Code tab) or OpenAI Codex, signed in to your subscription. The editor, readers, and auditor all run on that subscription; no separate API account is needed.
